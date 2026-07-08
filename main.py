@@ -1,6 +1,6 @@
 import requests
 
-api_key = 'b826d765b29d9a0c8e23213b3d2a8d8f'
+api_key = ' '
 
 user_input = input("Enter city:")
 
